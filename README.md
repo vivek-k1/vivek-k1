@@ -17,13 +17,12 @@
 
 ## 🧑‍💻 About Me
 
-I'm a software developer and data science student at **IIT Madras (BS Programme)** with a strong focus on **Machine Learning**, **backend development**, and building impactful applications. I love taking complex problems and turning them into clean, functional code — whether that's debugging complex ML models or building full-stack platforms from the ground up. 
+I'm a software developer and data science student at **IIT Madras (BS Programme)** with a strong focus on **Machine Learning**, **backend development**, and building impactful applications. I love taking complex problems and turning them into clean, functional code whether that's debugging complex ML models or building full-stack platforms from the ground up. 
 
-- 🎓 Currently pursuing **BS in Data Science & Applications** at IIT Madras
-- 🏆 Winner of the **Anthropic Claude Builder Club Hackathon** with my project, *CivicSync*
-- 🎨 Passionate about graphic design, visual identity, and branding (creator of *Nirmaanify*)
-- 🤝 Actively involved in mentoring peers and organizing tech workshops
-- 📍 Based in Dhanbad, Jharkhand, India
+-  Currently pursuing **BS in Data Science & Applications** at IIT Madras
+-  Winner of the **Anthropic Claude Builder Club Hackathon** with my project, *CivicSync*
+-  Passionate about graphic design, visual identity, and branding (creator of *Nirmaanify*)
+-  Actively involved in mentoring peers and organizing tech workshops
 
 ---
 
