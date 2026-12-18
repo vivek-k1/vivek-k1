@@ -128,6 +128,14 @@ Ask a PostgreSQL database questions in plain English.
 
 <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=vivek-k1&theme=tokyonight&hide_border=true" />
 
+<br /><br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vivek-k1/vivek-k1/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vivek-k1/vivek-k1/output/github-snake.svg" />
+  <img alt="Snake animation eating the contribution graph" src="https://raw.githubusercontent.com/vivek-k1/vivek-k1/output/github-snake.svg" />
+</picture>
+
 </div>
 
 ---
