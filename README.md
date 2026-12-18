@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Vivek Kumar - AI and Full-Stack Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=Vivek%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20%26%20Full-Stack%20Engineer&descSize=18&descAlignY=57" />
+<img width="100%" alt="Vivek Kumar - AI and Full-Stack Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=Vivek%20Kumar&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=AI%20and%20Full-Stack%20Engineer&descSize=18&descAlignY=57" />
 
 <a href="https://github.com/vivek-k1">
   <img alt="Typing animation listing areas of work" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=620&lines=Data+Science+Undergrad+at+IIT+Madras;Agentic+AI+%26+RAG+Builder;Full-Stack+Developer;Anthropic+Claude+Builder+Club+Hackathon+Winner" />
