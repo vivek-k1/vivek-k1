@@ -67,10 +67,11 @@ Ask a PostgreSQL database questions in plain English.
 
 | Project | Built with | Link |
 | :--- | :--- | :---: |
-| [BS Companion](https://iitmbsc-student-projects.github.io/the-companion/) | Study app for IIT Madras BS students, 8,000+ visits | [Open](https://iitmbsc-student-projects.github.io/the-companion/) |
+| [BS Companion](https://iitmbsc-student-projects.github.io/the-companion/) | Study app for IIT Madras BS students, 8,000+ visits | [Open](https://iitmbsc-student-projects.github.io/the-companion/) 
 | [Sayaa](https://github.com/vivek-k1/Sayaa) | TypeScript, safer night-walk routes with emergency alerts | [Code](https://github.com/vivek-k1/Sayaa) |
 | [Krishi Drishti](https://github.com/vivek-k1/Krishi-Drishti) | JavaScript, farm advice in local dialect from Soil Health Card photos | [Code](https://github.com/vivek-k1/Krishi-Drishti) |
 | [Smart Scan](https://github.com/vivek-k1/Smart_Scan_strategy_for_Electronic_Warfare_MVP_Version2) | Python, Smart India Hackathon receiver scheduler | [Code](https://github.com/vivek-k1/Smart_Scan_strategy_for_Electronic_Warfare_MVP_Version2) |
+|IITMBS|Next.js|[Open](https://iitmbs.co.in/)|
 
 </details>
 
